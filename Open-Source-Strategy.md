@@ -16,9 +16,10 @@ If quayside is able to even improve project performance by 1%, it could have a l
 
 Part of the problem with developing a Project Management app is that rarely projects are just a single person doing them, and the data needed comes from such a variety of places. This all-in-one problem seems to hit ERPs as a category pretty badly as well. We really liked the model that Odoo uses and have seen this ERP growing substantially (they are also on the GPL license). If we can integrate w/ an ERP it may get us all the relevant data and let us “side-car” along another successful application. This may be difficult because it could require a political imposition into another community’s roadmap. One of the factors of open source is that you now need to manage a community or it will manage you.
 
-Sustainable finances & Investors
+# Sustainable finances & Investors
 
 What’s the opportunity for an investor if you’ve gone open source? Besides helping the world (like a politician or non-profit might), quayside intends to make a lot of money by selling subscriptions to our hosted service. This is where users can just login at quayside.app and get everything they need without having to worry about setting up their own servers. The TAM is massive (who isn’t involved in a project?), and we expect to offer a unique service that offers a lot of value.
 
 The Red hat type training and support model of revenue generation is very interesting, but not very easily scalable as it relies on offering a service. We may start off doing something like this because it would be a good way to get user feedback on their projects.
 
+This is an excerpt from the wider quayside vision document here: https://docs.google.com/document/d/112kSh-BJOLhBmpE4l7tyQjMesGNbZXmhEWw9AP2gfcw/edit
